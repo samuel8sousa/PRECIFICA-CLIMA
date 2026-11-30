@@ -126,6 +126,15 @@
             android:textSize="16sp"
             android:textColor="@color/text_primary"/>
 
+        <Button
+            android:id="@+id/btnGerarPdf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Gerar relatório em PDF"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/primary_teal" />
+
     </LinearLayout>
 
 </ScrollView>
